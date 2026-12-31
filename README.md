@@ -1,4 +1,4 @@
-# 尔英 ITX i9-12900HK 黑苹果 EFI 引导
+# HackintoshEFIErying12900HK · 尔英 ITX i9-12900HK 黑苹果 EFI 引导
 
 [![OpenCore](https://img.shields.io/badge/OpenCore-1.0.5-blue?logo=apple&logoColor=white)](https://github.com/acidanthera/OpenCorePkg)
 [![macOS](https://img.shields.io/badge/macOS-Sequoia%2015.6.1-brightgreen?logo=apple&logoColor=white)](https://www.apple.com.cn/macos/)
