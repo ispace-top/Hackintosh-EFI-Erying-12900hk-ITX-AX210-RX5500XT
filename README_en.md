@@ -1,4 +1,4 @@
-# HackintoshEFIErying12900HK · Erying ITX i9-12900HK Hackintosh EFI
+# Erying ITX i9-12900HK Hackintosh EFI
 
 [![OpenCore](https://img.shields.io/badge/OpenCore-1.0.5-blue?logo=apple&logoColor=white)](https://github.com/acidanthera/OpenCorePkg)
 [![macOS](https://img.shields.io/badge/macOS-Sequoia%2015.6.1-brightgreen?logo=apple&logoColor=white)](https://www.apple.com/macos/)
